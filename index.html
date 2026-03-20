@@ -1,0 +1,63 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="Get a list of random monsters from My Singing Monsters.">
+    <meta name="keywords" content="MSM, My Singing Monsters, MSM Random Monster Getter, Random Getter, MSM Spin Wheel, My Singing Monsters Random Monster Getter">
+    <meta name="author" content="MonstyrSlayr">
+
+    <meta property="og:url" content="https://monstyrslayr.github.io/randomMonsterGetter/"/>
+    <meta property="og:title" content="MSM Random Monster Getter"/>
+    <meta property="og:description" content="Get a list of random monsters from My Singing Monsters."/>
+    <meta property="og:image" content="https://raw.githubusercontent.com/MonstyrSlayr/monstyrslayr.github.io/main/img/MSMRMG2.png"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:locale" content="en_US"/>
+
+    <meta property="twitter:url" content="https://monstyrslayr.github.io/randomMonsterGetter/">
+    <meta property="twitter:title" content="MSM Random Monster Getter">
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:description" content="Get a list of random monsters from My Singing Monsters."/>
+    <meta property="twitter:image" content="https://raw.githubusercontent.com/MonstyrSlayr/monstyrslayr.github.io/main/img/MSMRMG2.png"/>
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="style.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+
+    <title>MSM Random Monster Getter</title>
+</head>
+<body>
+    <header>
+        <h1>MSM Random Monster Getter</h1>
+    </header>
+
+    <p>A simple app for a stream idea I had</p>
+    <p>Use the arrow keys to switch between random monsters</p>
+    <p>The order is predetermined on load</p>
+
+    <div id="generatedMonster">
+        <img id="monsterImg">
+        <h2 id="monsterName"></h2>
+        <p id="monsterBio"></p>
+    </div>
+
+    <div id="arrowKeys">
+        <button id="leftArrow"><</button>
+        <button id="rightArrow">></button>
+    </div>
+
+    <footer>
+        <p>Welcome to my random monster getter for MSM fans.</p>
+        <p>Report any issues and feedback to <a href="https://discord.com/channels/@me/434840883637125121" target="_blank">@MonstyrSlayr on Discord</a></p>
+        <p><a href="https://monstyrslayr.github.io/msmProjects" target="_blank">Check out some of my other MSM related projects!</a></p>
+        <p><a href="https://monstyrslayr.github.io/randomMonsterGenerator" target="_blank">For a more controlled and refined Random Monster Generator, click here!</a></p>
+        <p>Portions of the materials used are trademarks and/or copyrighted works of Big Blue Bubble. All rights reserved
+            by Big Blue Bubble. This material is not official and is not endorsed by Big Blue Bubble.</p>
+    </footer>
+    
+    <script type="module" src="./script.js"></script>
+</body>
+</html>
